@@ -1,0 +1,25 @@
+typescript/
+│
+├── node_modules/              ← npm created this (DON'T TOUCH)
+│
+├── 01-basics/
+├── 02-basic-types/
+├── 03-arrays-tuples/
+├── 04-objects/
+├── 05-functions/
+├── 06-type-aliases/
+├── 07-interfaces/
+├── 08-union-intersection/
+├── 09-enums/
+├── 10-any-unknown-never/
+├── 11-type-narrowing/
+├── 12-generics/
+├── 13-utility-types/
+├── 14-advanced-types/
+├── 15-classes-oop/
+├── 16-modules/
+├── 17-error-handling/
+├── 18-async-typescript/
+├── 19-typescript-api/
+├── 20-react-typescript/
+└── 21-nextjs-typescript/
